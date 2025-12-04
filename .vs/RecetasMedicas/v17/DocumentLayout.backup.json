@@ -1,0 +1,312 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.interfaz\\icitaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|solutionrelative:services\\webapi.interfaz\\icitaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.implementation\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|solutionrelative:services\\webapi.implementation\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.implementation\\servicioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|solutionrelative:services\\webapi.implementation\\servicioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.implementation\\citaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|solutionrelative:services\\webapi.implementation\\citaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.implementation\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{706B514A-B9CC-4E84-BCBF-9CD0F2FDE170}|Services\\WebApi.Implementation\\WebApi.Implementation.csproj|solutionrelative:services\\webapi.implementation\\proveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi.model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|solutionrelative:webapi.model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.interfaz\\iproveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|solutionrelative:services\\webapi.interfaz\\iproveedorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi.model\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|solutionrelative:webapi.model\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\controllers\\proveedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\proveedorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD91B930-5BBC-42A7-8ED6-C1F16AAF46FD}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.interfaz\\iservicioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|solutionrelative:services\\webapi.interfaz\\iservicioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi.model\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|solutionrelative:webapi.model\\servicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\webapi.model\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B31482C9-5F4A-4C76-B937-26BEF6B63265}|WebApi.Model\\WebApi.Model.csproj|solutionrelative:webapi.model\\proveedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|c:\\users\\hp\\desktop\\recetasmedicas\\services\\webapi.interfaz\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E710265D-E06B-41EE-B4E9-66CBC84277B7}|Services\\WebApi.Interfaz\\WebApi.Interfaz.csproj|solutionrelative:services\\webapi.interfaz\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CitaService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\CitaService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Implementation\\CitaService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\CitaService.cs",
+              "RelativeToolTip": "Services\\WebApi.Implementation\\CitaService.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAAIwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:14:25.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Implementation\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\UsuarioService.cs",
+              "RelativeToolTip": "Services\\WebApi.Implementation\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:54:28.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\appsettings.json",
+              "RelativeToolTip": "WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAD6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T06:25:18.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:28:01.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ICitaService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\ICitaService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Interfaz\\ICitaService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\ICitaService.cs",
+              "RelativeToolTip": "Services\\WebApi.Interfaz\\ICitaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:13:26.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServicioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\ServicioService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Implementation\\ServicioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\ServicioService.cs",
+              "RelativeToolTip": "Services\\WebApi.Implementation\\ServicioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:12:48.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProveedorService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\ProveedorService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Implementation\\ProveedorService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Implementation\\ProveedorService.cs",
+              "RelativeToolTip": "Services\\WebApi.Implementation\\ProveedorService.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAJoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:11:11.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Usuario.cs",
+              "RelativeDocumentMoniker": "WebApi.Model\\Usuario.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Usuario.cs",
+              "RelativeToolTip": "WebApi.Model\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:46:43.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProveedorService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IProveedorService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Interfaz\\IProveedorService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IProveedorService.cs",
+              "RelativeToolTip": "Services\\WebApi.Interfaz\\IProveedorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:10:19.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Cita.cs",
+              "RelativeDocumentMoniker": "WebApi.Model\\Cita.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Cita.cs",
+              "RelativeToolTip": "WebApi.Model\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:48:33.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:16:25.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\ServiciosController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAADgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:23:34.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProveedoresController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\ProveedoresController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\ProveedoresController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\ProveedoresController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\ProveedoresController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:22:49.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAEsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:24:14.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IServicioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IServicioService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Interfaz\\IServicioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IServicioService.cs",
+              "RelativeToolTip": "Services\\WebApi.Interfaz\\IServicioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T06:11:53.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Proveedor.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Proveedor.cs",
+              "RelativeDocumentMoniker": "WebApi.Model\\Proveedor.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Proveedor.cs",
+              "RelativeToolTip": "WebApi.Model\\Proveedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:47:20.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Servicio.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Servicio.cs",
+              "RelativeDocumentMoniker": "WebApi.Model\\Servicio.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\WebApi.Model\\Servicio.cs",
+              "RelativeToolTip": "WebApi.Model\\Servicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:47:52.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "Services\\WebApi.Interfaz\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\HP\\Desktop\\RecetasMedicas\\Services\\WebApi.Interfaz\\IUsuarioService.cs",
+              "RelativeToolTip": "Services\\WebApi.Interfaz\\IUsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T05:53:25.739Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\bin\Debug\net8.0\WebApi.Model.deps.json
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\bin\Debug\net8.0\WebApi.Model.dll
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\bin\Debug\net8.0\WebApi.Model.pdb
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.AssemblyInfo.cs
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.sourcelink.json
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.dll
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\refint\WebApi.Model.dll
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\WebApi.Model.pdb
+C:\Users\HP\Desktop\RecetasMedicas\WebApi.Model\obj\Debug\net8.0\ref\WebApi.Model.dll

@@ -1,0 +1,16 @@
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\bin\Debug\net8.0\WebApi.Interfaz.deps.json
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\bin\Debug\net8.0\WebApi.Interfaz.dll
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\bin\Debug\net8.0\WebApi.Interfaz.pdb
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\bin\Debug\net8.0\WebApi.Model.dll
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\bin\Debug\net8.0\WebApi.Model.pdb
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.AssemblyInfo.cs
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.sourcelink.json
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.I.7D0FE1F1.Up2Date
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.dll
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\refint\WebApi.Interfaz.dll
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\WebApi.Interfaz.pdb
+C:\Users\HP\Desktop\RecetasMedicas\Services\WebApi.Interfaz\obj\Debug\net8.0\ref\WebApi.Interfaz.dll
